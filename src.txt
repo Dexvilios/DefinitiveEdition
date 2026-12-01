@@ -1,1 +1,5 @@
+https://raw.githubusercontent.com/skfoa/tg-proxy-fetcher/refs/heads/main/data/proxies/http.txt
+https://raw.githubusercontent.com/skfoa/tg-proxy-fetcher/refs/heads/main/data/proxies/https.txt
+https://raw.githubusercontent.com/skfoa/tg-proxy-fetcher/refs/heads/main/data/proxies/socks5.txt
+https://raw.githubusercontent.com/skfoa/tg-proxy-fetcher/refs/heads/main/data/proxies/sstp.txt
 
